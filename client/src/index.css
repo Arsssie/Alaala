@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-alaala-bg: #F8F5EF;
+  --color-alaala-primary: #A67C52;
+  --color-alaala-dark: #3D342C;
+  --color-alaala-muted: #A69B8E;
+}
+
+body {
+  margin: 0;
+  background-color: #F8F5EF;
+  color: #3D342C;
+  font-family: Arial, sans-serif;
+}
