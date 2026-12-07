@@ -1,15 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Inter:wght@400;500;600&display=swap");
 @import "tailwindcss";
 
 @theme {
-  --color-alaala-bg: #F8F5EF;
-  --color-alaala-primary: #A67C52;
-  --color-alaala-dark: #3D342C;
-  --color-alaala-muted: #A69B8E;
+  --color-plum: #640d5f;
+  --color-crimson: #d91656;
+  --color-tangerine: #eb5b00;
+  --color-sun: #ffb200;
+  --color-paper: #fff8f4;
+  --color-ink: #2b1029;
+  --color-muted: #7a6578;
+  --color-line: #ebdde6;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-script: "Dancing Script", cursive;
 }
 
-body {
-  margin: 0;
-  background-color: #F8F5EF;
-  color: #3D342C;
-  font-family: Arial, sans-serif;
+@layer base {
+  body { @apply bg-paper font-sans text-ink antialiased; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-plum; }
+}
+
+@layer components {
+  .card { @apply rounded-xl border border-line bg-white; }
+  .input { @apply w-full rounded-lg border border-line bg-white px-3 py-2 text-sm outline-none focus:border-plum; }
+  .page-title { @apply text-2xl font-semibold; }
 }
